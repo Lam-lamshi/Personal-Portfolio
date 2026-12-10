@@ -28,6 +28,7 @@ body {
 }
 
 .navbar-container {
+  pointer-events: auto;
   width: 100%;
   max-width: 1150px;
   display: flex;
@@ -46,7 +47,7 @@ body {
   font-size: 1.2rem;
   font-weight: 700;
   white-space: nowrap;
-  cursor: not-allowed;
+  cursor: pointer;
 }
 
 .navbar-links {
@@ -179,7 +180,7 @@ body {
 
     .navbar-cta{
 
-        width:35%;
+        width:auto;
         text-align:center;
     }
 

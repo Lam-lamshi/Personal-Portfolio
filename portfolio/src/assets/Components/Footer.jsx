@@ -6,22 +6,22 @@ export default function Footer() {
               <a
                 href="https://github.com/Lam-lamshi"
                 target="_blank"
-                rel="https://github.com/Lam-lamshi"
+                rel="noopener noreferrer"
+                aria-label="Emmanuel Wisdom on GitHub"
               >
                 <i className="fab fa-flip fa-github"></i>
               </a>
 
               <a
-                href="https://x.com/"
+                href="https://x.com/Emmanuel176757"
                 target="_blank"
                 rel="noopener noreferrer"
               >
                 <i className="fab 2x fa-fade fa-x-twitter"></i>
               </a>
                <a
-                href=""
-                target="_blank"
-                rel="noopener noreferrer"
+                href="tel:+2347076592988"
+                aria-label="Call Emmanuel Wisdom"
               >
                 <i className="fa-solid fa-shake fa-phone"></i>
               </a>

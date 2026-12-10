@@ -22,11 +22,13 @@ function App() {
   return (
     <>
       <Navbar />  
+      <main id="home">
       <Hero />
       <Counter />
       <Projects />
         <Skills />
       <Colaboration />
+      </main>
       <Footer />
     </>
   )

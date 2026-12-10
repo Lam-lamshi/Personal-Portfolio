@@ -13,7 +13,7 @@
     max-width: 700px;
     margin: auto;
 }
-.skills-header h1{
+.skills-header h2{
     font-size: 2.5rem;
     font-weight: 800;
     margin-bottom: 20px;
@@ -56,7 +56,7 @@
     transform: translateY(-10px);
     box-shadow: 0 30px 60px rgba(0, 0, 0, 0.5);
 }
-.skill-box h2{
+.skill-box h3{
     font-size: 2rem;
     font-weight: 800;
     margin-bottom: 15px;
@@ -67,3 +67,4 @@
     line-height: 1.7;
     color: #e1e4e7;
 }
+.skill-box h3 { font-size: 1.65rem; line-height: 1.25; }

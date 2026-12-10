@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" role="img" aria-labelledby="title description">
+  <title id="title">NutriMenu AI project architecture</title>
+  <desc id="description">A Python and Streamlit prototype for Nigerian meal comparisons, with SciPy optimisation and AWS integrations.</desc>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#13382a"/><stop offset="1" stop-color="#0b211c"/></linearGradient></defs>
+  <rect width="640" height="400" fill="url(#bg)"/>
+  <g font-family="Arial,sans-serif">
+    <text x="38" y="50" fill="#a6d4b6" font-size="11" letter-spacing="2">PYTHON / STREAMLIT / AWS</text>
+    <text x="38" y="114" fill="#ffffff" font-size="44" font-weight="700">NutriMenu AI</text>
+    <text x="38" y="150" fill="#cbdfd1" font-size="16">Nigerian meals. Plant-based possibilities.</text>
+    <g fill="#173f31" stroke="#46745b"><rect x="38" y="197" width="166" height="105" rx="12"/><rect x="237" y="197" width="166" height="105" rx="12"/><rect x="436" y="197" width="166" height="105" rx="12"/></g>
+    <path d="M204 250h33m166 0h33" stroke="#90bd9e" stroke-width="2"/>
+    <g fill="#ffffff" font-size="18" font-weight="700"><text x="59" y="237">Streamlit</text><text x="259" y="237">SciPy</text><text x="458" y="237">AWS</text></g>
+    <g fill="#b1cfbc" font-size="12"><text x="59" y="265">Meal comparison</text><text x="59" y="284">and ingredient tables</text><text x="259" y="265">Budget and protein</text><text x="259" y="284">quantity optimisation</text><text x="458" y="265">Accounts, history,</text><text x="458" y="284">and AI integrations</text></g>
+    <text x="38" y="357" fill="#91b79e" font-size="11" letter-spacing="1.5">PROJECT ARCHITECTURE · SOURCE AVAILABLE</text>
+  </g>
+</svg>

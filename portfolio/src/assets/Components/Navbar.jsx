@@ -2,7 +2,7 @@ import './Navbar.css'
 
 export default function Navbar() {
   return (
-    <header className="navbar-wrapper" id="home">
+    <header className="navbar-wrapper">
       <div className="navbar-container">
         <a className="navbar-logo" href="#home">
           Lammy
